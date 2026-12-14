@@ -14,6 +14,7 @@ The bot lets users search a catalog of movies and series, browse details, and re
 - 🗂️ **Organized Catalog** — Structured library for easy browsing and discovery.
 - ⚡ **Fast & Simple** — Lightweight search and suggestion flow for a smooth user experience.
 
+<!--
 ## 📸 Screenshots
 
 <p align="center">
@@ -31,3 +32,5 @@ The bot lets users search a catalog of movies and series, browse details, and re
   <img src="screenshots/show_page.jpg" width="30%" />
   <img src="screenshots/statistics_page.jpg" width="30%" />
 </p>
+
+-->
